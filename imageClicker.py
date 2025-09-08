@@ -23,7 +23,7 @@ while running:
     result_window = "Result window"
 
     imageDetect = cv2.imread('screenie.png')
-    template = cv2.imread('ar.png',cv2.IMREAD_UNCHANGED)
+    template = cv2.imread('template.png',cv2.IMREAD_UNCHANGED)
     template_rgb = template[:,:,:3]
     alpha = template[:,:,3]
     _, mask = cv2.threshold(alpha, 1, 255, cv2.THRESH_BINARY)
