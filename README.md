@@ -1,4 +1,4 @@
-#Autoclicker with Image detection
+# Autoclicker with Image detection
 
 This project achieves image detection with template matching
 
